@@ -4,3 +4,5 @@
 * [Template de submódulo](Template-Home-Submodulo)
 * [Documentação para clientes](https://ajuda.controleonline.com/)
 * [README](README)
+
+* [Cliente × Vendedor](Cliente-Vendedor-Vinculo-e-Permissoes)

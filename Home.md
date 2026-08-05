@@ -52,3 +52,18 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 ## README migrado do repositorio
 
 - [README](README)
+
+## Documentação técnica (por categoria)
+
+### Pessoas, clientes e vínculos
+
+- [Cliente × Vendedor — vínculo e permissões](Cliente-Vendedor-Vinculo-e-Permissoes)
+
+### Módulos do mesmo fluxo
+
+| Módulo | Wiki |
+| --- | --- |
+| `ui-crm` (entrada comercial) | https://github.com/ControleOnline/ui-crm/wiki |
+| `ui-customers` (detalhe / aba Vendedores) | https://github.com/ControleOnline/ui-customers/wiki |
+| `api-platform-people` (backend de vínculos) | https://github.com/ControleOnline/api-platform-people/wiki |
+| App home | https://github.com/ControleOnline/app-community/wiki |
