@@ -67,3 +67,7 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 | `ui-customers` (detalhe / aba Vendedores) | https://github.com/ControleOnline/ui-customers/wiki |
 | `api-platform-people` (backend de vínculos) | https://github.com/ControleOnline/api-platform-people/wiki |
 | App home | https://github.com/ControleOnline/app-community/wiki |
+
+### Cadastro e acesso
+
+- [Auto-cadastro (Create Account)](Auto-cadastro-Create-Account) — endpoint público `POST /create-account`, payload e fluxo people → users

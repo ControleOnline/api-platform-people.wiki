@@ -6,3 +6,5 @@
 * [README](README)
 
 * [Cliente × Vendedor](Cliente-Vendedor-Vinculo-e-Permissoes)
+
+* [Auto-cadastro](Auto-cadastro-Create-Account)
