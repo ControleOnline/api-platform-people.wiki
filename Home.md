@@ -58,6 +58,7 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 ### Pessoas, clientes e vínculos
 
 - [Cliente × Vendedor — vínculo e permissões](Cliente-Vendedor-Vinculo-e-Permissoes)
+- [People — preservação de capitalização (name/alias)](People-Name-Alias-Case)
 
 ### Módulos do mesmo fluxo
 
