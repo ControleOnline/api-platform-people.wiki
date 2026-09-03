@@ -9,3 +9,4 @@
 * [People — capitalização name/alias](People-Name-Alias-Case)
 
 * [Auto-cadastro](Auto-cadastro-Create-Account)
+* [People soft-delete schema](People-Soft-Delete-Schema)

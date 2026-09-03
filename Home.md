@@ -57,6 +57,7 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 
 ### Pessoas, clientes e vínculos
 
+- [People soft-delete schema](People-Soft-Delete-Schema) — colunas `deleted`/`deleted_at`, migration #83, link para runbook na API
 - [Cliente × Vendedor — vínculo e permissões](Cliente-Vendedor-Vinculo-e-Permissoes)
 - [People — preservação de capitalização (name/alias)](People-Name-Alias-Case)
 
