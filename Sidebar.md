@@ -10,3 +10,4 @@
 
 * [Auto-cadastro](Auto-cadastro-Create-Account)
 * [People soft-delete schema](People-Soft-Delete-Schema)
+* [Document — metadata $vehicle](Document-Vehicle-Metadata-Compatibility)
