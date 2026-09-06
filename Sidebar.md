@@ -6,6 +6,7 @@
 * [README](README)
 
 * [Cliente × Vendedor](Cliente-Vendedor-Vinculo-e-Permissoes)
+* [Fluxos de cadastro de pessoas](Cadastro-de-Pessoas)
 * [People — capitalização name/alias](People-Name-Alias-Case)
 
 * [Auto-cadastro](Auto-cadastro-Create-Account)
