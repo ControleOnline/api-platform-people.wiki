@@ -60,6 +60,7 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 - [People soft-delete schema](People-Soft-Delete-Schema) — colunas `deleted`/`deleted_at`, migration #83, link para runbook na API
 - [Document — metadata `$vehicle`](Document-Vehicle-Metadata-Compatibility) — compatibilidade Doctrine / hotfix #88 (webhook iFood)
 - [Cliente × Vendedor — vínculo e permissões](Cliente-Vendedor-Vinculo-e-Permissoes)
+- [Cadastro de Pessoas, Contatos, Usuários e Vendedores](Cadastro-de-Pessoas-Contatos-Usuarios-e-Vendedores) — fluxo completo PF/PJ, contatos, User e salesman/sellers-client
 - [People — preservação de capitalização (name/alias)](People-Name-Alias-Case)
 
 ### Módulos do mesmo fluxo
