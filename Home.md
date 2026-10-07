@@ -76,3 +76,18 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 ### Cadastro e acesso
 
 - [Auto-cadastro (Create Account)](Auto-cadastro-Create-Account) — endpoint público `POST /create-account`, payload e fluxo people → users
+
+## Documentação técnica (por categoria)
+
+### Contratos de leitura
+
+- [Leitura de colaboradores via peopleLink](Leitura-Colaboradores-PeopleLink) — filtros já existentes; sem delta na #981/#967
+
+### Módulos do mesmo fluxo
+
+| Módulo | Entrada |
+| --- | --- |
+| `ui-people` | https://github.com/ControleOnline/ui-people/wiki |
+| `ui-customers` | https://github.com/ControleOnline/ui-customers/wiki |
+| `ui-employee` | https://github.com/ControleOnline/ui-employee/wiki |
+| App-Home | https://github.com/ControleOnline/app-community/wiki |
